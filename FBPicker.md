@@ -29,9 +29,7 @@ phasepapy.phasepicker.fbpicker
 + FBSummary
  
 ## class FBPicker
-   	FBpicker is designed to make picks based on the energy ratio of filtered data.
- 
- 
+FBpicker is designed to make picks based on the energy ratio of filtered data. 
 This is a pure python implementation of FBpicker it might be more efficient to wrap the 
 original c-code with swig, but it appears to be more complex than necessary. It uses 
 obspy and numpy to implement the picker routines. 
