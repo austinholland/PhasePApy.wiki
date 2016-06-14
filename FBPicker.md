@@ -13,7 +13,7 @@ phasepapy.phasepicker.fbpicker
 + obspy.core.json
 + math
 + matplotlib
-+ bumpy
++ numpy
 + matplotlib.pyplot
 + obspy.core.quakeml
 + obspy.core.scripts
