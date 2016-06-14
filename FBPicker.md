@@ -43,19 +43,19 @@ follow to associate the picks with phase types.
 **__init__(self, t_long=5, freqmin=1, corner=1, perc_taper=0.1, mode='rms', t_ma=20, nsigma=6, t_up=0.78, nr_len=2, nr_coeff=2, pol_len=10, pol_coeff=10, uncert_coeff=3)**
 
 Parameter description:
-`  t_long       : the time in seconds of moving window to calculate CFn of each bandpass filtered data
-  freq_min     : the center frequency of first octave filtering band
-  cnr          : corner order of bandpass filtering
-  t_ma         : the time in seconds of the moving average window for dynamic threshold
-  n_sigma      : controls the level of threshold to trigger potential picks
-  t_up         : the time in seconds not allowed consecutive pick in this duration
-  mode         : two options: standard deviation (std) or root mean square (rms)
-  nr_len       : noise ratio filter window length before and after potential picks used to calculate standard deviation 
-  nr_coeff     : control threshold level to determine if remove the pick by comparing std or rms on both sides of each potential pick  
-  pol_len      : window length in samples to calculate the standard deviation of waveform before the picks
-  pol_coeff    : determine if declare first motion as Compression or Dilation by comparing the first local extreme value after pick and standard deviation in previous window
-  uncert_len   : window length in time to calculate the rms of the CF before the picks, we make it as long as t_ma
-  uncert_coeff : control the floating level based on the noise of CF`
+    t_long       : the time in seconds of moving window to calculate CFn of each bandpass filtered data
+    freq_min     : the center frequency of first octave filtering band
+    cnr          : corner order of bandpass filtering
+    t_ma         : the time in seconds of the moving average window for dynamic threshold
+    n_sigma      : controls the level of threshold to trigger potential picks
+    t_up         : the time in seconds not allowed consecutive pick in this duration
+    mode         : two options: standard deviation (std) or root mean square (rms)
+    nr_len       : noise ratio filter window length before and after potential picks used to calculate standard deviation 
+    nr_coeff     : control threshold level to determine if remove the pick by comparing std or rms on both sides of each potential pick  
+    pol_len      : window length in samples to calculate the standard deviation of waveform before the picks
+    pol_coeff    : determine if declare first motion as Compression or Dilation by comparing the first local extreme value after pick and standard deviation in previous window
+    uncert_len   : window length in time to calculate the rms of the CF before the picks, we make it as long as t_ma
+    uncert_coeff : control the floating level based on the noise of CF`
 
 **picks(self, tr)**
 
