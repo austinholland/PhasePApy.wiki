@@ -62,7 +62,7 @@ Parameter description:
 Make picks, polarity, snr, and uncertainty.
  
 ## class FBSummary
-   	The class summarizes all bands CFn, threshold level, cleans the false picks, determines uncertainty, polarity 
+The class summarizes all bands CFn, threshold level, cleans the false picks, determines uncertainty, polarity 
 and plots band filtered data, statistics for each band, and CF.
  
 ### Methods defined here:
