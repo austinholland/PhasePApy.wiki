@@ -1,7 +1,7 @@
 # Welcome to the PhasePApy wiki!
 
 + [Examples](https://github.com/austinholland/PhasePApy/wiki/Examples#phasepapy-examples)
-+ Help
++ [Help](https://github.com/austinholland/PhasePApy/wiki/Help#phasepapy-help)
 
 ## Introduction
 The PhasePApy has two sub-packages: the PhasePicker and Associator, aiming to identify phase arrival onsets and associate them to phase types respectively. The PhasePicker and Associator can work jointly or separately. Three autopickers are im- plemented in the PhasePicker sub-package: the frequency band picker ([FBPicker](https://github.com/austinholland/PhasePApy/wiki/FBPicker#fbpicker)), the Akaike Information Criteria (AIC) function derivative picker ([AICDPicker](https://github.com/austinholland/PhasePApy/wiki/AICDPicker#aicdpicker)), and the kurtosis picker ([KTPicker](https://github.com/austinholland/PhasePApy/wiki/KTPicker#ktpicker)). The FBpicker is a modified method from Lomax et al. (2012). The FBpicker automatically adapts to instrumentation sampling rate and no need to specify triggering threshold for P- or S-waves. The AICDpicker uses the derivation of the AIC function to determine the characteristic function (Sleeman and van Eck, 1999; Maeda, 1985). The KTpicker in the PhasePicker is a kurtosis-based picker (Saragiotis et al., 2002; Panagiotakis et al., 2008). There are two associators included in the Associator sub-package: the 1D and 3D Associator, which determine phase types for picks can best fit potential earthquakes by minimizing root mean square (RMS) residuals of the misfits. Both two associators use travel-time look up tables to determine the best estimation of the earthquake location and evaluate the phase type for picks.
