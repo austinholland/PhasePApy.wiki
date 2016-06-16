@@ -17,6 +17,13 @@ commenting out the appropriate lines of code.
 
 ![CF and pick](https://github.com/austinholland/PhasePApy/wiki/images/figure_fbpicker.png)
 
+```scnl: CROK.HHZ.OK.
+picks: [UTCDateTime(2016, 6, 9, 11, 15, 34, 710000)]
+polarity: ['D']
+signal to noise ratio: [ 26.6]
+uncertainty: [ 0.02]
+...```
+
 ### AICDPicker Example
 Uses the vertical channel for the same data used in the FBPicker example.
 
