@@ -9,3 +9,4 @@
   * 3D
 
 ## PhasePApy Operational FlowChart
+![CF and pick](https://github.com/austinholland/PhasePApy/wiki/images/Flowchart.png)
