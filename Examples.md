@@ -8,4 +8,4 @@ and run the python scripts.  You must of course have the required libraries.
 ```python example_fbpicker.py```
 This example uses data for an earthquake in Oklahoma downloaded from IRIS.  It demonstrates
 establishing a picker object that can be applied consistently to multiple channels of data.
-![CF and pick](https://github.com/austinholland/PhasePApy.wiki/images/figure_fbpicker.png)
+![CF and pick](https://github.com/austinholland/PhasePApy/wiki/images/figure_fbpicker.png)
