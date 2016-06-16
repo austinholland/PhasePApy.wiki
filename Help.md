@@ -1,9 +1,9 @@
 # PhasePApy Help
 
 ## Module Documentation
-* FBPicker
-* KTPicker
-* AICDPicker
+* [FBPicker](https://github.com/austinholland/PhasePApy/wiki/FBPicker)
+* [KTPicker](https://github.com/austinholland/PhasePApy/wiki/KTPicker)
+* [AICDPicker](https://github.com/austinholland/PhasePApy/wiki/AICDPicker)
 * Associator
   * 1D
   * 3D
