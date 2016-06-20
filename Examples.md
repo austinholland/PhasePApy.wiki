@@ -52,4 +52,4 @@ was used to create a custom velocity model and then travel times for focal depth
 We have developed an example script that then demonstrates the 1D associator including
 building the 1D traveltime lookup table using a standard velocity model so that one has an
 example of how to build traveltime tables appropriate for their own region.  More information
-on building traveltime tables is [TTtables](https://github.com/austinholland/PhasePApy/wiki/TTtables)
+on building traveltime tables is at [TTtables](https://github.com/austinholland/PhasePApy/wiki/TTtables).
