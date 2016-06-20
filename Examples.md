@@ -38,3 +38,18 @@ Uses the vertical channel for the same data used in the FBPicker example.
 Because the associator requires additional software to calculate travel-time tables, we have
 included a data directory that includes travel-time tables, and the associated data for the
 example event in the SRL paper.
+
+The data and traveltime tables reside in ```examples/data_20130616153750/```
+
+### 1D Associator Example
+The traveltime table used in this example was calculated using the standard Oklahoma 
+Geological Survey velocity model (Darold et al., 2015).  The stand-alone version of TauP 
+was used to create a custom velocity model and then travel times for focal depths of 5.0 km.
+
+```python example_example_1dassociator_OK.py```
+
+### TravelTime Tables
+We have developed an example script that then demonstrates the 1D associator including
+building the 1D traveltime lookup table using a standard velocity model so that one has an
+example of how to build traveltime tables appropriate for their own region.  More information
+on building traveltime tables is [TTtables](https://github.com/austinholland/PhasePApy/wiki/TTtables)
