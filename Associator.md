@@ -26,7 +26,7 @@ Package Contents
 
 ### Classes 
 **class LocalAssociator(builtins.object)**
-   	The 1D Associator associate picks with travel time curve of 1D velocity of fixed hypocenter depth.
+The 1D Associator associate picks with travel time curve of 1D velocity of fixed hypocenter depth.
  
 Methods defined here:
 
@@ -47,8 +47,10 @@ loc_uncert_thresh: location uncertainty in degree
 **associate_candidates(self)**
 
 Associate all possible candidate events by comparing the projected origin-times.
-comb(self, tt)
-# create the combinations from different stations
+
+**comb(self, tt)**
+
+create the combinations from different stations
 
 **id_candidate_events(self)**
 
@@ -75,7 +77,8 @@ locating function is to sum all the distance difference between the iterating gu
 Cluster picks from different components on the same station.
 
 **residual(location, args)**
-residual function, location is the median lon and lat, args format is (lon, lat, d_km, sta, delta)
+residual function, location is the median
+ lon and lat, args format is (lon, lat, d_km, sta, delta)
 
 **residuals_minimum(location, args)**
 
