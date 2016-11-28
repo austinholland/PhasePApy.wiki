@@ -4,7 +4,7 @@
 + [Help](https://github.com/austinholland/PhasePApy/wiki/Help#phasepapy-help)
 
 ## Introduction
-The PhasePApy has two sub-packages: the PhasePicker and Associator, aiming to identify phase 
+The PhasePApy (Chen and Holland, 2016) has two sub-packages: the PhasePicker and Associator, aiming to identify phase 
 arrival onsets and associate them to phase types respectively. The PhasePicker and Associator 
 can work jointly or separately. Three autopickers are implemented in the PhasePicker 
 sub-package: the frequency band picker 
