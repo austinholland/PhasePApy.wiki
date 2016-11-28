@@ -32,6 +32,9 @@ PhasePicker requires the Python libraries Obspy, Numpy, and Scipy, maybe Mat- pl
 ##References
 Beyreuther, M., R. Barsch, L. Krischer, T. Megies, Y. Behr, and J. Wassermann (2010), Obspy: A python toolbox for seismology, Seismological Research Letter, 81(3), 530–533.
 
+Chen,C., and A. A. Holland, (2016). PhasePApy: A Robust Pure Python Package for Automatic 
+Identification of Seismic Phases, Seismological Research Letters, 87(6), DOI: 10.1785/0220160019.
+
 Hunter, J. D. (2007), Matplotlib: a 2d graphics evironment, Computing in Science and Engineering, 9(3), 90–95.
 
 Jones, E., E. Oliphant, and P. Peterson (2001), Scipy: Open source scientific tools for python, http://www.scipy.org.
